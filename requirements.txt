@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+pyarrow>=17.0
+streamlit>=1.40
+plotly>=6.0
+openpyxl>=3.1
